@@ -14,3 +14,17 @@ MemoryCaptures/
 
 Library/
 obj/
+
+# Unity/IDE generated
+*.csproj
+*.sln
+*.slnx
+.vscode/
+*_BurstDebugInformation_DoNotShip/
+ProfilerCaptures/
+
+# Junk
+.DS_Store
+*.blend1
+*.blend1.meta
+*.crdownload
